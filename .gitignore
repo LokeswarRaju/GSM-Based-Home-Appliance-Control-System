@@ -1,0 +1,46 @@
+# Compiled output files
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.out
+*.axf
+*.map
+*.lst
+*.d
+*.a
+*.lib
+
+# Debug/build folders
+build/
+Debug/
+Release/
+out/
+dist/
+*.bak
+*.tmp
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.uvguix.*
+*.uvoptx
+*.uvprojx.user
+*.launch
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Local/private configuration
+private_config.h
+secrets.h
+.env
+.env.*
+
+# Do not ignore source, header, documentation, or project diagrams.
